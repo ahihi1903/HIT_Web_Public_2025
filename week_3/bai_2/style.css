@@ -1,0 +1,70 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #a8ffd6, #2b9649);
+}
+.profile-card {
+    background-color: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 320px;
+    color: #fff;
+}
+.profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 20px;
+    border: 4px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.profile-name {
+    font-size: 26px;
+    font-weight: bold;
+    color: #55fff9;
+    margin-bottom: 8px;
+}
+.profile-title {
+    font-size: 18px;
+    color: #eee;
+    margin-bottom: 20px;
+}
+.profile-description {
+    font-size: 15px;
+    color: #eee;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+.profile-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.profile-btn {
+    background-color: rgba(255, 255, 255, 0.3);
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+.profile-btn:hover {
+    background-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-2px);
+}
